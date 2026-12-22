@@ -1,0 +1,1022 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A special 30th monthsary surprise filled with love and memories.">
+    <meta name="theme-color" content="#f7f0ff">
+
+    <title>30 Months With You 💜</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="background.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicButton" class="music-button" type="button"
+        aria-label="Toggle background music" title="Toggle music">
+        🔇
+    </button>
+
+    <!-- BACKGROUND ANIMATIONS -->
+    <div id="floatingHearts" class="floating-hearts" aria-hidden="true"></div>
+    <div id="sparkles" class="sparkles" aria-hidden="true"></div>
+
+
+    <!-- =====================================
+         1. CATCH THE HEARTS GAME - FIRST PAGE
+    ====================================== -->
+
+    <section id="gameScreen" class="screen game-screen">
+
+        <div class="game-content">
+
+            <p class="small-label">A LITTLE GAME FOR YOU 💜</p>
+
+            <div class="game-heart-icon" aria-hidden="true">♥</div>
+
+            <h1>Catch My Hearts!</h1>
+
+            <p class="game-instruction">
+                Catch 3 falling hearts to unlock your surprise!
+                <br>
+                Ready? Let's play! 💗
+            </p>
+
+            <h3 class="game-score-label">
+                Hearts Caught:
+                <span id="gameScore">0</span> / 3
+            </h3>
+
+            <div id="gameArea" class="game-area">
+                <p id="gameFeedback" aria-live="polite">
+                    Catch the falling hearts! ♥
+                </p>
+            </div>
+
+            <button id="unlockButton" class="main-button hidden" type="button">
+                Open Your Surprise 🎁
+            </button>
+
+            <p class="game-note">A little game before your special surprise.</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         2. WELCOME SCREEN
+    ====================================== -->
+
+    <section id="welcomeScreen" class="screen welcome-screen hidden">
+
+        <div class="welcome-content">
+
+            <p class="small-label">A LITTLE SURPRISE FOR YOU</p>
+
+            <div class="big-heart" aria-hidden="true">♥</div>
+
+            <h1>30 Months<br>With You</h1>
+
+            <p class="intro-text">
+                Thirty months of memories, laughter, little moments,
+                and beautiful chapters.
+                <br><br>
+                I made something special just for you.
+                Are you ready to open it? 💜
+            </p>
+
+            <button id="startButton" class="main-button" type="button">
+                Open this 💌
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         3. 30 MEMORIES SCREEN
+    ====================================== -->
+
+    <section id="monthsScreen" class="screen hidden">
+
+        <div class="page-content">
+
+            <p class="small-label">OUR LITTLE COLLECTION</p>
+
+            <h1>30 Months of Memories</h1>
+
+            <p class="section-description">
+                Every heart holds a little memory.
+                Click each one and let's look back at our journey together. 💜
+            </p>
+
+            <div id="heartContainer" class="heart-container"></div>
+
+            <p class="hint">♡ Click a heart to open a memory ♡</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         4. MEMORY MODAL
+    ====================================== -->
+
+    <div id="memoryModal" class="modal hidden"
+        role="dialog" aria-modal="true" aria-labelledby="memoryTitle">
+
+        <div class="memory-card">
+
+            <button id="closeMemory" class="close-button"
+                type="button" aria-label="Close memory">
+                ×
+            </button>
+
+            <p id="memoryNumber" class="memory-number">MONTH 1</p>
+
+            <div class="memory-heart" aria-hidden="true">♥</div>
+
+            <h2 id="memoryTitle">Our Memory</h2>
+
+            <div class="photo-wrapper">
+
+                <img id="memoryImage" src="" alt="Our memory">
+
+                <div id="photoPlaceholder" class="photo-placeholder">
+                    📸
+                    <span>Add your photo</span>
+                </div>
+
+            </div>
+
+            <p id="memoryText" class="memory-text">
+                Our beautiful memory.
+            </p>
+
+            <div class="memory-navigation">
+
+                <button id="previousButton" class="nav-button"
+                    type="button">
+                    ← Previous
+                </button>
+
+                <button id="nextButton" class="nav-button"
+                    type="button">
+                    Next →
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         5. FINAL MEMORY SCREEN
+    ====================================== -->
+
+    <section id="finalScreen" class="screen hidden">
+
+        <div class="final-content">
+
+            <p class="small-label">ONE LAST SURPRISE</p>
+
+            <div class="final-heart" aria-hidden="true">♥</div>
+
+            <h1>30 Months</h1>
+
+            <h2>And Still Counting... 💜</h2>
+
+            <p class="final-intro">
+                You made it through all 30 hearts.
+
+                <br><br>
+
+                Thirty little chapters.
+                Thirty months of memories.
+
+                <br><br>
+
+                We've shared so many moments,
+                and I know there are still
+                more memories waiting for us.
+
+                <br><br>
+
+                But before this little surprise ends,
+                there's something I want you to read.
+            </p>
+
+            <button id="letterButton" class="main-button" type="button">
+                Open My Letter 💌
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         6. LOVE LETTER SCREEN
+    ====================================== -->
+
+    <section id="letterScreen" class="screen hidden">
+
+        <div class="letter-card">
+
+            <div class="letter-decoration" aria-hidden="true">💜</div>
+
+            <p class="small-label">
+                A LITTLE SOMETHING FROM MY HEART
+            </p>
+
+            <h1>A Letter For You</h1>
+
+            <div id="letterText" class="letter-text"></div>
+
+            <div id="letterCursor" class="letter-cursor" aria-hidden="true">
+                ♥
+            </div>
+
+            <button id="finishButton" class="main-button hidden" type="button">
+                One Last Surprise 🎁
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         7. FINAL SURPRISE SCREEN
+    ====================================== -->
+
+    <section id="surpriseScreen" class="screen hidden">
+
+        <div class="surprise-content">
+
+            <button id="surpriseBox" class="surprise-box"
+                type="button" aria-label="Open the gift">
+                🎁
+            </button>
+
+            <p class="small-label">OUR 30TH MONTHSARY</p>
+
+            <h1>Happy 30th Monthsary! 💜</h1>
+
+            <p class="surprise-message">
+
+                Here's to every memory we've made,
+                every laugh we've shared,
+                and every little moment that made
+                our journey special.
+
+                <br><br>
+
+                Thank you for being part of my life.
+                Thank you for the memories,
+                the happiness, and the little things
+                that make our story ours.
+
+                <br><br>
+
+                30 months down, and so many more
+                beautiful memories to create.
+
+                <br><br>
+
+                This isn't the end of our story.
+
+                <br>
+
+                It's just another beautiful chapter. 💜
+
+            </p>
+
+            <div class="final-hearts" aria-hidden="true">
+                ♥ ♥ ♥
+            </div>
+
+            <p class="small-label">
+                30 MONTHS DOWN, MORE MEMORIES TO GO.
+            </p>
+
+            <button id="restartButton" class="main-button" type="button">
+                Start Again 💌
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         JAVASCRIPT
+    ====================================== -->
+
+    <script>
+
+    // =====================================
+    // 1. SELECT HTML ELEMENTS
+    // =====================================
+
+    const welcomeScreen = document.getElementById("welcomeScreen");
+    const monthsScreen = document.getElementById("monthsScreen");
+    const finalScreen = document.getElementById("finalScreen");
+    const letterScreen = document.getElementById("letterScreen");
+    const gameScreen = document.getElementById("gameScreen");
+    const surpriseScreen = document.getElementById("surpriseScreen");
+
+    const heartContainer = document.getElementById("heartContainer");
+    const memoryModal = document.getElementById("memoryModal");
+
+    const memoryNumber = document.getElementById("memoryNumber");
+    const memoryTitle = document.getElementById("memoryTitle");
+    const memoryImage = document.getElementById("memoryImage");
+    const memoryText = document.getElementById("memoryText");
+    const photoPlaceholder = document.getElementById("photoPlaceholder");
+
+    const music = document.getElementById("backgroundMusic");
+    const musicButton = document.getElementById("musicButton");
+
+    const gameArea = document.getElementById("gameArea");
+    const gameFeedback = document.getElementById("gameFeedback");
+    const gameScore = document.getElementById("gameScore");
+    const unlockButton = document.getElementById("unlockButton");
+
+    const letterText = document.getElementById("letterText");
+    const letterCursor = document.getElementById("letterCursor");
+    const finishButton = document.getElementById("finishButton");
+
+    const surpriseBox = document.getElementById("surpriseBox");
+
+    const startButton = document.getElementById("startButton");
+    const letterButton = document.getElementById("letterButton");
+    const restartButton = document.getElementById("restartButton");
+
+
+    // =====================================
+    // 2. MUSIC FUNCTION
+    // =====================================
+
+    let musicPlaying = false;
+
+    async function toggleMusic() {
+
+        if (musicPlaying) {
+
+            music.pause();
+            musicPlaying = false;
+            musicButton.textContent = "🔇";
+
+        } else {
+
+            try {
+
+                await music.play();
+
+                musicPlaying = true;
+                musicButton.textContent = "🎵";
+
+            } catch (error) {
+
+                console.log("Music playback was blocked.", error);
+
+            }
+
+        }
+
+    }
+
+    musicButton.addEventListener("click", toggleMusic);
+
+
+    // =====================================
+    // 3. FLOATING HEARTS ANIMATION
+    // =====================================
+
+    const floatingHearts = document.getElementById("floatingHearts");
+
+    function createFloatingHearts() {
+
+        if (!floatingHearts) return;
+
+        floatingHearts.innerHTML = "";
+
+        for (let i = 0; i < 25; i++) {
+
+            const heart = document.createElement("div");
+
+            heart.classList.add("floating-heart");
+            heart.textContent = "♥";
+
+            heart.style.left = Math.random() * 100 + "%";
+            heart.style.fontSize = (12 + Math.random() * 25) + "px";
+            heart.style.animationDuration = (8 + Math.random() * 12) + "s";
+            heart.style.animationDelay = (Math.random() * 10) + "s";
+
+            floatingHearts.appendChild(heart);
+
+        }
+
+    }
+
+    createFloatingHearts();
+
+
+    // =====================================
+    // 4. SPARKLES ANIMATION
+    // =====================================
+
+    const sparkleContainer = document.getElementById("sparkles");
+
+    function createSparkles() {
+
+        if (!sparkleContainer) return;
+
+        sparkleContainer.innerHTML = "";
+
+        for (let i = 0; i < 35; i++) {
+
+            const sparkle = document.createElement("div");
+
+            sparkle.classList.add("sparkle");
+            sparkle.textContent = "✦";
+
+            sparkle.style.left = Math.random() * 100 + "%";
+            sparkle.style.top = Math.random() * 100 + "%";
+            sparkle.style.animationDelay = Math.random() * 3 + "s";
+            sparkle.style.animationDuration = (1.5 + Math.random() * 2) + "s";
+
+            sparkleContainer.appendChild(sparkle);
+
+        }
+
+    }
+
+    createSparkles();
+
+
+    // =====================================
+    // 5. 30 MONTHS MEMORIES
+    // =====================================
+
+    const memories = [
+
+        { title: "Our Beginning", image: "1.jpg", text: "Every beautiful story has a beginning. This is where our little journey started. 💜" },
+
+        { title: "Another Month With You", image: "2.jpg", text: "Another month, another reason to be thankful for the memories we share." },
+
+        { title: "Little Moments", image: "3.jpg", text: "Sometimes the simplest moments become the most unforgettable ones." },
+
+        { title: "Growing Together", image: "4.jpg", text: "Another chapter filled with laughter, lessons, and beautiful memories." },
+
+        { title: "Five Months", image: "5.jpg", text: "Five months of having someone who makes ordinary days feel special." },
+
+        { title: "Sweet Memories", image: "6.jpg", text: "A collection of little moments that I will always treasure." },
+
+        { title: "Lucky Seven", image: "7.jpg", text: "Seven months, and still so many stories to tell." },
+
+        { title: "Our Little World", image: "8.jpg", text: "Thank you for making our little world full of unforgettable moments." },
+
+        { title: "Nine Months", image: "9.jpg", text: "Another month added to our beautiful story." },
+
+        { title: "Ten Months", image: "10.jpg", text: "Ten months of memories that deserve to be remembered." },
+
+        { title: "More Than Memories", image: "11.jpg", text: "Every moment with you becomes something worth keeping." },
+
+        { title: "One Year Together", image: "12 (2).png", text: "Twelve months! A whole year of memories and moments to celebrate." },
+
+        { title: "Thirteen Months", image: "13.jpg", text: "A new chapter begins, and I am grateful for every little moment." },
+
+        { title: "Fourteen Months", image: "14.png", text: "Thank you for being part of my favorite memories." },
+
+        { title: "Fifteen Months", image: "15.jpg", text: "Fifteen months of laughter, stories, and unforgettable experiences." },
+
+        { title: "Sixteen Months", image: "16.jpg", text: "Another month, another collection of reasons to smile." },
+
+        { title: "Seventeen Months", image: "17.jpg", text: "Every chapter brings something new and special." },
+
+        { title: "Eighteen Months", image: "18.jpg", text: "A year and a half of memories that I will always appreciate." },
+
+        { title: "Nineteen Months", image: "19.jpg", text: "Little adventures, random laughter, and moments worth remembering." },
+
+        { title: "Twenty Months", image: "20.jpg", text: "Twenty months! And our story keeps getting more beautiful." },
+
+        { title: "Twenty-One Months", image: "21.jpg", text: "Another milestone filled with moments that make me happy." },
+
+        { title: "Twenty-Two Months", image: "22.jpg", text: "Thank you for all the little things that make our journey special." },
+
+        { title: "Twenty-Three Months", image: "23.jpg", text: "Every memory is another piece of our story." },
+
+        { title: "Twenty-Four Months", image: "24.jpg", text: "Two whole years of memories, laughter, and shared experiences." },
+
+        { title: "Twenty-Five Months", image: "25.jpg", text: "Twenty-five months, and there is still so much to look forward to." },
+
+        { title: "Twenty-Six Months", image: "26.jpg", text: "A special chapter filled with moments I will always carry in my heart." },
+
+        { title: "Twenty-Seven Months", image: "27.jpg", text: "Another month of learning, growing, and making memories." },
+
+        { title: "Twenty-Eight Months", image: "28.jpg", text: "I hope we never stop appreciating the little things." },
+
+        { title: "Twenty-Nine Months", image: "29.jpg", text: "One more month added to our beautiful journey." },
+
+        { title: "Our Thirtieth Month", image: "30.jpg", text: "Thirty months! This is another beautiful milestone in our story. And I cannot wait for the memories still waiting for us. Happy 30th Monthsary! 💜" }
+
+    ];
+
+
+    // =====================================
+    // 6. GENERATE 30 HEARTS
+    // =====================================
+
+    let currentMemory = 0;
+
+    function createMemoryHearts() {
+
+        heartContainer.innerHTML = "";
+
+        memories.forEach((memory, index) => {
+
+            const heart = document.createElement("button");
+
+            heart.classList.add("memory-item");
+
+            heart.innerHTML = `
+                ♥
+                <span>${index + 1}</span>
+            `;
+
+            heart.type = "button";
+
+            heart.setAttribute(
+                "aria-label",
+                `Open month ${index + 1}`
+            );
+
+            heart.addEventListener("click", () => {
+                openMemory(index);
+            });
+
+            heartContainer.appendChild(heart);
+
+        });
+
+    }
+
+    createMemoryHearts();
+
+
+    // =====================================
+    // 7. OPEN MEMORY
+    // =====================================
+
+    function openMemory(index) {
+
+        currentMemory = index;
+
+        const memory = memories[currentMemory];
+
+        memoryNumber.textContent = `MONTH ${currentMemory + 1}`;
+        memoryTitle.textContent = memory.title;
+        memoryText.textContent = memory.text;
+
+        memoryImage.style.display = "none";
+        photoPlaceholder.style.display = "flex";
+
+        memoryImage.onload = () => {
+
+            memoryImage.style.display = "block";
+            photoPlaceholder.style.display = "none";
+
+        };
+
+        memoryImage.onerror = () => {
+
+            memoryImage.style.display = "none";
+            photoPlaceholder.style.display = "flex";
+
+        };
+
+        memoryImage.src = memory.image;
+
+        memoryModal.classList.remove("hidden");
+
+        updateNavigation();
+
+    }
+
+
+    // =====================================
+    // 8. PREVIOUS AND NEXT BUTTONS
+    // =====================================
+
+    function updateNavigation() {
+
+        document.getElementById("previousButton").disabled =
+            currentMemory === 0;
+
+        document.getElementById("nextButton").disabled =
+            currentMemory === memories.length - 1;
+
+    }
+
+    document.getElementById("previousButton").addEventListener("click", () => {
+
+        if (currentMemory > 0) {
+            openMemory(currentMemory - 1);
+        }
+
+    });
+
+    document.getElementById("nextButton").addEventListener("click", () => {
+
+        if (currentMemory < memories.length - 1) {
+            openMemory(currentMemory + 1);
+        }
+
+    });
+
+
+    // =====================================
+    // 9. CLOSE MEMORY
+    // =====================================
+
+    function closeMemoryModal() {
+
+        memoryModal.classList.add("hidden");
+
+        if (currentMemory === memories.length - 1) {
+            showScreen(finalScreen);
+        }
+
+    }
+
+    document.getElementById("closeMemory").addEventListener("click", closeMemoryModal);
+
+    memoryModal.addEventListener("click", (event) => {
+
+        if (event.target === memoryModal) {
+            closeMemoryModal();
+        }
+
+    });
+
+
+    // =====================================
+    // 10. SCREEN NAVIGATION
+    // =====================================
+
+    function showScreen(screen) {
+
+        const screens = [
+            welcomeScreen,
+            monthsScreen,
+            finalScreen,
+            letterScreen,
+            gameScreen,
+            surpriseScreen
+        ];
+
+        screens.forEach(item => {
+            item.classList.add("hidden");
+        });
+
+        screen.classList.remove("hidden");
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+
+    }
+
+
+    // =====================================
+    // 11. START BUTTON
+    // =====================================
+
+    startButton.addEventListener("click", async () => {
+
+        showScreen(monthsScreen);
+
+        if (!musicPlaying) {
+
+            try {
+
+                await music.play();
+
+                musicPlaying = true;
+                musicButton.textContent = "🎵";
+
+            } catch (error) {
+
+                console.log("Press the music button to play music.");
+
+            }
+
+        }
+
+    });
+
+
+    // =====================================
+    // 12. LETTER BUTTON
+    // =====================================
+
+    letterButton.addEventListener("click", () => {
+
+        showScreen(letterScreen);
+        startTypingLetter();
+
+    });
+
+
+    // =====================================
+    // 13. ANIMATED LOVE LETTER
+    // =====================================
+
+    const loveLetter = `To my favorite person,
+
+Happy 30th Monthsary! 💜
+
+I honestly don't know where to begin because there are so many things I want to say.
+
+First, thank you.
+
+Thank you for being part of my life and for giving me so many memories to look back on. Thank you for every laugh, every conversation, every little moment, and even the simple things that somehow become special when they involve you.
+
+Thirty months may sound like just a number, but for me, it represents so many experiences, lessons, and memories that I will always treasure.
+
+Of course, our journey hasn't always been perfect. We have our own differences, misunderstandings, and difficult days. But those moments also remind me that every relationship is a journey of learning, understanding, and growing together.
+
+I hope we never lose the little things that make our story special.
+
+I hope we continue making memories, supporting each other, celebrating small victories, and finding happiness in ordinary days.
+
+If there's one thing I want you to know, it's that I appreciate you more than words can explain.
+
+Thank you for these 30 months.
+
+And here's to more months, more memories, more laughter, and more beautiful chapters together.
+
+Happy 30th Monthsary, Love ko! 💜
+
+With love,
+Your favorite person. ♥`;
+
+    let typingIndex = 0;
+    let typingInterval = null;
+
+    function startTypingLetter() {
+
+        clearInterval(typingInterval);
+
+        letterText.textContent = "";
+        typingIndex = 0;
+
+        finishButton.classList.add("hidden");
+        letterCursor.classList.remove("hidden");
+
+        typingInterval = setInterval(() => {
+
+            if (typingIndex < loveLetter.length) {
+
+                letterText.textContent += loveLetter.charAt(typingIndex);
+                typingIndex++;
+
+            } else {
+
+                clearInterval(typingInterval);
+
+                letterCursor.classList.add("hidden");
+                finishButton.classList.remove("hidden");
+
+            }
+
+        }, 35);
+
+    }
+
+
+    // =====================================
+    // 14. CATCH THE HEARTS GAME
+    // =====================================
+
+    let score = 0;
+    let heartSpawner = null;
+    let gameFinished = false;
+
+    function startGame() {
+
+        score = 0;
+        gameFinished = false;
+
+        gameScore.textContent = score;
+        gameFeedback.textContent = "Catch the falling hearts! ♥";
+
+        unlockButton.classList.add("hidden");
+
+        gameArea.innerHTML = "";
+        gameArea.appendChild(gameFeedback);
+
+        clearInterval(heartSpawner);
+
+        heartSpawner = setInterval(() => {
+
+            if (!gameFinished) {
+                createFallingHeart();
+            }
+
+        }, 850);
+
+    }
+
+
+    // CREATE FALLING HEARTS
+
+    function createFallingHeart() {
+
+        const heart = document.createElement("button");
+
+        heart.classList.add("falling-heart");
+        heart.textContent = "♥";
+        heart.type = "button";
+
+        heart.setAttribute("aria-label", "Catch this heart");
+
+        heart.style.left = Math.random() * 85 + "%";
+
+        heart.addEventListener("click", () => {
+
+            if (gameFinished) return;
+
+            score++;
+            gameScore.textContent = score;
+
+            heart.remove();
+
+            gameFeedback.textContent = "Yay! You caught one! 💜";
+
+            if (score >= 3) {
+                finishGame();
+            }
+
+        });
+
+        heart.addEventListener("animationend", () => {
+            heart.remove();
+        });
+
+        gameArea.appendChild(heart);
+
+    }
+
+
+    // FINISH GAME
+
+    function finishGame() {
+
+        gameFinished = true;
+
+        clearInterval(heartSpawner);
+
+        gameArea.querySelectorAll(".falling-heart").forEach(heart => {
+            heart.remove();
+        });
+
+        gameFeedback.textContent =
+            "You caught all 3 hearts! Your surprise is ready! 💗";
+
+        unlockButton.classList.remove("hidden");
+
+    }
+
+
+    // =====================================
+    // 15. UNLOCK - GO TO WELCOME SCREEN
+    // =====================================
+
+    unlockButton.addEventListener("click", () => {
+
+        showScreen(welcomeScreen);
+
+    });
+
+
+    // =====================================
+    // 16. LOVE LETTER - GO TO FINAL SURPRISE
+    // =====================================
+
+    finishButton.addEventListener("click", () => {
+
+        clearInterval(typingInterval);
+
+        showScreen(surpriseScreen);
+
+    });
+
+
+    // =====================================
+    // 17. GIFT BOX ANIMATION
+    // =====================================
+
+    surpriseBox.addEventListener("click", () => {
+
+        surpriseBox.classList.remove("gift-pop");
+
+        // Restart animation
+        void surpriseBox.offsetWidth;
+
+        surpriseBox.classList.add("gift-pop");
+
+        createFloatingHearts();
+
+    });
+
+
+    // =====================================
+    // 18. RESTART WEBSITE
+    // =====================================
+
+    restartButton.addEventListener("click", () => {
+
+        memoryModal.classList.add("hidden");
+
+        clearInterval(typingInterval);
+        clearInterval(heartSpawner);
+
+        letterText.textContent = "";
+
+        finishButton.classList.add("hidden");
+        letterCursor.classList.remove("hidden");
+
+        typingIndex = 0;
+        currentMemory = 0;
+
+        showScreen(gameScreen);
+        startGame();
+
+    });
+
+
+    // =====================================
+    // 19. KEYBOARD SUPPORT
+    // =====================================
+
+    document.addEventListener("keydown", (event) => {
+
+        if (event.key === "Escape" &&
+            !memoryModal.classList.contains("hidden")) {
+
+            closeMemoryModal();
+
+        }
+
+        if (!memoryModal.classList.contains("hidden")) {
+
+            if (event.key === "ArrowLeft" && currentMemory > 0) {
+                openMemory(currentMemory - 1);
+            }
+
+            if (
+                event.key === "ArrowRight" &&
+                currentMemory < memories.length - 1
+            ) {
+                openMemory(currentMemory + 1);
+            }
+
+        }
+
+    });
+
+
+    // =====================================
+    // 20. START WEBSITE WITH GAME
+    // =====================================
+
+    showScreen(gameScreen);
+    startGame();
+
+
+    // =====================================
+    // WEBSITE LOADED
+    // =====================================
+
+    console.log("30 Months With You 💜 Website Loaded!");
+
+    </script>
+
+</body>
+</html>
